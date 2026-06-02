@@ -1,0 +1,6 @@
+{
+  "name": "RecordX Pro",
+  "description": "Professional screen recorder with video editing, high-quality audio, floating widgets, and AI features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
